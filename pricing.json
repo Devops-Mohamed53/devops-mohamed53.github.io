@@ -1,0 +1,62 @@
+{
+  "pricingPlans": [
+    {
+      "tier": "Starter",
+      "monthlyFee": "AED 299",
+      "commission": "8% per delivery",
+      "deliveries": "Up to 50/month",
+      "features": [
+        "Real-time tracking",
+        "Email support",
+        "Basic delivery reporting",
+        "Standard driver assignment",
+        "Digital proof of delivery"
+      ],
+      "highlight": false,
+      "label": null,
+      "cta": "Get Started"
+    },
+    {
+      "tier": "Business",
+      "monthlyFee": "AED 799",
+      "commission": "6% per delivery",
+      "deliveries": "Up to 200/month",
+      "features": [
+        "Priority driver assignment",
+        "WhatsApp + email support",
+        "Advanced analytics dashboard",
+        "Customer tracking links",
+        "Dedicated account manager",
+        "Multi-stop delivery routes"
+      ],
+      "highlight": true,
+      "label": "Most Popular",
+      "cta": "Start Business Plan"
+    },
+    {
+      "tier": "Enterprise",
+      "monthlyFee": "Custom",
+      "commission": "Negotiable",
+      "deliveries": "Unlimited",
+      "features": [
+        "Dedicated driver team",
+        "24/7 priority support",
+        "Custom integrations & API",
+        "White-label tracking",
+        "SLA guarantees",
+        "Monthly business reviews"
+      ],
+      "highlight": false,
+      "label": null,
+      "cta": "Contact Sales"
+    }
+  ],
+  "pricingSection": {
+    "label": "Transparent Pricing",
+    "heading": "Subscription + Commission Hybrid",
+    "headingHighlight": "Commission Hybrid",
+    "description": "A fixed monthly subscription gives you access to our platform and driver network. A small commission per delivery ensures our incentives are aligned with yours — we only earn when you deliver.",
+    "noteTitle": "How the hybrid model works:",
+    "noteDescription": "Your monthly subscription covers platform access, driver network availability, and base support. The per-delivery commission (charged on successful deliveries only) ensures iComing is always motivated to complete your deliveries efficiently. No hidden fees, no surprises."
+  }
+}
